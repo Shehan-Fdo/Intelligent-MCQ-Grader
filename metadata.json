@@ -1,0 +1,5 @@
+{
+  "name": "Intelligent MCQ Grader",
+  "description": "An intelligent multiple-choice question (MCQ) grader. Users can upload a JSON answer key, which is analyzed by Gemini. After completing the test, the app provides a detailed score and identifies incorrect answers.",
+  "requestFramePermissions": []
+}
